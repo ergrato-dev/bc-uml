@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: 3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Objetivo
 
 Unir las clases de tu dominio con las relaciones UML correctas y comprobar sus multiplicidades con un diagrama de objetos de una situación concreta.

@@ -12,6 +12,13 @@ Bandas: Sobresaliente 90–100 · Notable 80–89 · Aprobado 70–79.
 
 ---
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Condición para evaluar:** la entrega incluye `USO-IA.md` completo, según la
+> [política de uso de IA](../../docs/uso-de-ia.md). Si falta, se devuelve sin nota y se puede corregir una vez. Ocultar
+> el uso de IA se trata como plagio. Declararlo no baja la nota.
+<!-- uso-ia:fin -->
+
 ## 🧠 Conocimiento (30%)
 
 Responde por escrito, con tus palabras, en 2 a 5 líneas cada una. 3 pts por respuesta: 3 = explica el porqué con un ejemplo propio; 2 = correcta sin porqué; 1 = parcial; 0 = incorrecta o copiada.

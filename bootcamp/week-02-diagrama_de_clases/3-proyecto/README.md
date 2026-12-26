@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: 3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Objetivo
 
 Pasar el modelo conceptual de tu dominio a un diagrama de clases en perspectiva de especificación: atributos tipados, operaciones con firma completa, enumeraciones, una clase abstracta y una interfaz.

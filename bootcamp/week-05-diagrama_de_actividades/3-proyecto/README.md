@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: 3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Objetivo
 
 Modelar con un diagrama de actividad el proceso núcleo de tu dominio, con particiones por responsable, decisiones, paralelo, objetos y señales, trazado hacia tus casos de uso y tu diagrama de clases.

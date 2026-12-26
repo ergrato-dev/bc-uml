@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: 3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Objetivo
 
 Modelar con una máquina de estados el ciclo de vida de la entidad principal de tu dominio, con estados que coinciden con su enumeración de estado, eventos que son operaciones de su clase, actividades internas, un estado compuesto y un pseudoestado.
